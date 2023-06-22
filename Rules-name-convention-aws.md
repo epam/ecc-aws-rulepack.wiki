@@ -15,7 +15,7 @@
 Where: 
 
 *   **cloud –** the name of the cloud (aws, gcp, azure)
-*   **id –** is a policy ID from Ruleset
+*   **id –** unique identifier in order
 *   **policy_name –** summary of the contents of the rule
 
 **policy_name** must comply with the following rules:
