@@ -47,7 +47,7 @@ policies:
 ```yaml  
 policies:
   - name: ecc-aws-080-bucket_policy_allows_https_requests
-    resource: aws.s3-light
+    resource: aws.s3
     description: |
       S3 Bucket Policy allows HTTP requests
     filters:
@@ -82,7 +82,7 @@ policies:
   
 ## Write Python test
 
-For AWS and GCP follow this guide - [Python unit tests](https://github.com/epam/ecc-aws-rulepack/wiki/Python-unit-tests)
+Follow this guide - [Python unit tests](https://github.com/epam/ecc-aws-rulepack/wiki/Python-unit-tests)
 
 ## Create a file with minimal permissions 
 
