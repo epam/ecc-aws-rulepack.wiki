@@ -493,6 +493,6 @@ When you already have ***cloud-custodian/policy_test.py*** and **red** and **gre
 
 ## Useful links
 
-Github CI/CD documentation - [Github CI/CD](https://docs.github.com/en/actions/learn-github-actions) 
+Github CI/CD documentation - [Github CI/CD](https://docs.github.com/en/actions/learn-github-actions)  
 Documentation about UnitTest Assert Methods \- [unittest — Unit testing framework](https://docs.python.org/3/library/unittest.html#test-cases)  
 The complete list of Python assert statements – [Python 3.x UnitTest Assert Methods](https://understandingdata.com/list-of-python-assert-statements-for-unit-tests/)
