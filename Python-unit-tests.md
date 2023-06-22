@@ -52,7 +52,7 @@ Before starting working on tests, create the required directories. In **tests/<p
 
 These tests are oriented to find **one red** resource in pre-recorded flight data inside **placebo-red** and **zero** resources in **placebo-green** flight data.
 
-After running a test with a command `**python3 policy_as_test.py record** **<policy_file> <policy_test> <output_dir>**` you'll get two folders with output files:
+After running a test with a command `python3 policy_as_test.py record <policy_file> <policy_test> <output_dir>` you'll get two folders with output files:
 
 *   Folder with recorded responses from a set of calls to the cloud that Custodian executes during policy execution. The folder with a name of a policy inside the one that you specified as _**output_dir**_ in the command, so the path is _**<output_dir>/<policy_name>**_. Files inside of it are responses that are saved as an individual JSON data file, they have the following name convention _<cloud_resource_name>.<method>_, from this information, we can find out what command to what services were applied during policy execution.
 *   Folder with rule execution results is the same folder as if you've run `custodian run` command, it's stored in the _**cloud-custodian/<policy_name>**_ folder with a **custodian-run.log, metadata.json** and **resources.json** files.
@@ -431,8 +431,10 @@ Line 12 contains a loop that makes call after call t find '_log_connections_' pa
 
 After you've prepared a _**cloud-custodian/policy_test.py**,_ you now can record a set of calls and save them to data files and then replay those calls later. Execute this command **twice**, for red and green infrastructure, do not forget to change the output folder to separate red and green output.
 
+```bash
 cd cloud-custodian
 python3 policy_as_test.py record /path_to_cloud_repo/policies/policy.yml policy_test /path_to_output_dir
+```
 
 *   _**policy_as_test.py**_ – the script which is used for recording and replaying the tests
 *   _**record** –_ the command for recording flight data
@@ -455,7 +457,7 @@ If you have run the test when two red and green infrastructures were deployed at
 *   Inside the **placebo-green** folder, edit each recorded JSON file to **keep only created green infrastructure** (remove all other resources except for green infrastructure).
 *   Inside **the placebo-red** folder, edit each recorded JSON file to **keep only created red infrastructure** (remove all other resources except for red infrastructure).
 
-In case of the folder has multiple files with the same name, but different numbering (_ecs.ListClusters**_**1.json_ and _ecs.ListClusters**_**2.json_), we need to find a file with green/red infrastructure and delete other files with the same name.  
+In case of the folder has multiple files with the same name, but different numbering (*ecs.ListClusters_***1.json**** and *ecs.ListClusters_***2.json****), we need to find a file with green/red infrastructure and delete other files with the same name.  
 If the file with green/red infrastructure is ecs.ListClusters_**2.json** we need to rename it to ecs.ListClusters_**1.json**
 
 ## Replay
@@ -464,7 +466,7 @@ After you prepared files in the previous step, you have to replay them to check 
 
 ### Green
 
-python3 policy_as_test.py  replay/path_to_cloud_repo/policies/policy.yml policy_test /path_to_output_dir_green
+`python3 policy_as_test.py  replay/path_to_cloud_repo/policies/policy.yml policy_test /path_to_output_dir_green`
 
 The correct result of the green test, the output should be **0 resources.**
 
@@ -472,14 +474,14 @@ The correct result of the green test, the output should be **0 resources.**
 
 ### Red
 
-python3 policy_as_test.py  replay/path_to_cloud_repo/policies/policy.yml policy_test /path_to_output_dir_red
+`python3 policy_as_test.py  replay/path_to_cloud_repo/policies/policy.yml policy_test /path_to_output_dir_red`
 
 The correct result of the red test, the output should be **1 resource.**
 
 ![image](images/correct_result_green.png)
   
 
-When you already have _**cloud-custodian/**__**policy_test.py**_ and _**red**_ and _**green**_ **flight data** tested and ready, your next step is to copy it to the corresponding file and folders in _**cloud_repository/tests/<policy_name>/**._
+When you already have ***cloud-custodian/policy_test.py*** and **red** and **green** **flight data** tested and ready, your next step is to copy it to the corresponding file and folders in _**cloud_repository/tests/<policy_name>/**._
 
 *   _cloud-custodian/**policy_test.py** → cloud_repository/tests/<policy_name>/**red_policy_test.py**_
 *   _/path_to_output_dir_green/\*.json → cloud_repository/tests/<policy_name>/**placebo-green/\*.json**_
