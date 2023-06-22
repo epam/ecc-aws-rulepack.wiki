@@ -38,13 +38,12 @@ When you have a :warning: (Issue template) ticket assigned for you to create a n
     ```
       
     
-3.  Now you can start working on a rule.
-    
-    a.  Create a file **<policy_name>.yml** for future rule in **policies/** folder. How to name a file you can find here - [Rule file name convention](https://github.com/epam/ecc-aws-rulepack/wiki/Rules-name-convention)
-    b.  Create in **terraform/<policy_name>/**  **green**, **red**, and **iam** folders.
-    c.  Create **placebo-green** and **placebo-red** folders in **tests/<policy_name>/**.
-    d.  Create _**<policy_number>**_**-policy.json** file in **terraform/<policy_name>/iam/** with minimum required permissions for a user to run Custodian policy.
-    e.  Create **red_policy_test.py** in **tests/<policy_name>/**.
+3.  Now you can start working on a rule.  
+    a.  Create a file **<policy_name>.yml** for future rule in **policies/** folder. How to name a file you can find here - [Rule file name convention](https://github.com/epam/ecc-aws-rulepack/wiki/Rules-name-convention)  
+    b.  Create in **terraform/<policy_name>/**  **green**, **red**, and **iam** folders.  
+    c.  Create **placebo-green** and **placebo-red** folders in **tests/<policy_name>/**.  
+    d.  Create _**<policy_number>**_**-policy.json** file in **terraform/<policy_name>/iam/** with minimum required permissions for a user to run Custodian policy.  
+    e.  Create **red_policy_test.py** in **tests/<policy_name>/**.  
     f.  (Optional) Create **green_policy_test.py** in **tests/<policy_name>/** in case rule requires it.
 
     ```bash
@@ -94,7 +93,7 @@ When you have a :warning: (Issue template) ticket assigned for you to create a n
     
       
     
-6.  Open Git repository in a Web-browser and **create a pull request into develop** branch.
+6.  Open Git repository in a Web-browser and **create a pull request into main** branch.
     *   For title enter your branch name: **feature/<rule_name>**.
     *   Select an **Assignee**. It must be someone from your cloud stream or if it isn't possible, assign a pull request (PR) to someone with a sufficient level of competence in your cloud.
     *   In **"Pull options",** check both box "Delete source branch when the pull request is accepted." and "Squash commits when the pull request is accepted.".
