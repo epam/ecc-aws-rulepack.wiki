@@ -115,7 +115,7 @@ The layout represents a base folder and file structure for repositories with sta
 *   :warning: **_iam_** - contains a JSON file with minimal permissions to create a custom role in AWS account that is able to run all Cloud Custodian rules in the repository. For more information: https://aws.amazon.com/iam/features/manage-permissions/
 *   **_policies_** - contains rules in _.yml_ format. Check our naming convention - [Rules name convention](https://github.com/epam/ecc-aws-rulepack/wiki/Rules-name-convention-aws).
 *   **_terraform_** - contains terraform scripts for each rule in the repository. Check how to write terraform scripts - [Terraform - Guide](https://github.com/epam/ecc-aws-rulepack/wiki/Terraform-Guide-AWS).
-*   **_terraform/<rulename>/iam_** - contains JSON file with permissions for creating a custom role with minimal permissions that is able to run a specific Cloud Custodian rule in the repository.
+*   **_terraform/\<rulename\>/iam_** - contains JSON file with permissions for creating a custom role with minimal permissions that is able to run a specific Cloud Custodian rule in the repository.
 *   **_tests_** - contains the python test file _red_policy_test.py_ and folders with records of green and red infrastructure in json files. In some rare cases, it may contain the _green_policy_test.py_ test file.
 *   **_CHANGELOG.md_** and **_version_** - contains information about recent updates in the repository. It is updated once a week at the end of the sprint.
 
