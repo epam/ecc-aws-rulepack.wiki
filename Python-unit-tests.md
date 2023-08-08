@@ -42,7 +42,7 @@
 
 We use **Github CI** to catch bugs and errors early in the rule development cycle. This process allows us to test the quality of our rules. This is implemented by using **Github** **pipelines** that execute Python scripts stored in **tests/<policy_name>/red_policy_test.py** file to run all the rules against a set of infrastructure that is defined in **tests/<policy_name>/{placebo-green,placebo-red}** folders. At the end of pipeline execution, it returns the result whether it was **passed** or **failed.** To create this infrastructure, we use Cloud Custodian flight-data capability, where infrastructure is **pre-recorded flight data** during the test process. 
 
-Pipeline configuration is written in **ci.yaml** file that is stored in the root directory of repositories – [ci.yaml](https://github.com/epam/ecc-aws-rulepack/blob/main/.github/workflows/ci.yaml) (GCP repo). Pipelines are triggered when you commit your changes in the remote branch and approved by project team members.
+Pipeline configuration is written in **ci.yaml** file that is stored in the root directory of repositories – [ci.yaml](https://github.com/epam/ecc-aws-rulepack/blob/main/.github/workflows/ci.yaml). Pipelines are triggered when you commit your changes in the remote branch and approved by project team members.
 
 For more information read this – [Github CI/CD](https://docs.github.com/en/actions/learn-github-actions)
 
