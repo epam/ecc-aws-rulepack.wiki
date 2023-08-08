@@ -88,4 +88,4 @@ Follow this guide - [Python unit tests](https://github.com/epam/ecc-aws-rulepack
 
 Create a file with minimal permissions for running the rule.
 
-Update [iam/All-permissions.json](https://github.com/epam/ecc-aws-rulepack/iam/All-permissions.json) file, make sure there are no duplicates
+Update [iam/All-permissions.json](https://github.com/epam/ecc-aws-rulepack/blob/main/iam/All-permissions.json) file, make sure there are no duplicates
