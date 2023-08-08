@@ -215,4 +215,4 @@ Some AWS resources are cross-regional (global) and policies with these resources
 
 *   Official Cloud Custodian documentation: https://cloudcustodian.io/  
 *   You can use the git repository for Cloud Custodian installation: https://github.com/cloud-custodian/cloud-custodian.git  
-*   Policies for analyzing AWS using Custodian: https://github.com/epam/ecc-gcp-rulepack.git
+*   Policies for analyzing AWS using Custodian: https://github.com/epam/ecc-aws-rulepack
