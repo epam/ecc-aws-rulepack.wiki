@@ -3,11 +3,11 @@
 
 ---
 ## Table of Contents
-1. [Create Terraform script](#Create-Terraform-script)  
-2. [Create static rule](#Create-static-rule)  
-  2.1. [Reverse rules](#Reverse-rules)  
-3. [Write Python test](#Write-Python-test)  
-4. [Create a file with minimal permissions](#Create-a-file-with-minimal-permissions)  
+1. [Create Terraform script](#create-terraform-script)  
+2. [Create static rule](#create-static-rule)  
+  2.1. [Reverse rules](#reverse-rules)  
+3. [Write Python test](#write-python-test)  
+4. [Create a file with minimal permissions](#create-a-file-with-minimal-permissions)  
 ---
 
 

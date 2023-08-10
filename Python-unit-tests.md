@@ -2,20 +2,20 @@
 ---
 
 ## Table of Contents
-1. [Prerequisites](#Prerequisites)  
-2. [CI process](#CI-process)  
-3. [Writing python test](#Writing-python-test)  
-4. [Record](#Record)  
-5. [Before replay](#Before-replay)  
-6. [Replay](#Replay)  
-7. [Useful links](#Useful-links)
+1. [Prerequisites](#prerequisites)  
+2. [CI process](#ci-process)  
+3. [Writing python test](#writing-python-test)  
+4. [Record](#record)  
+5. [Before replay](#before-replay)  
+6. [Replay](#replay)  
+7. [Useful links](#useful-links)
 
 ---
 
 ## Prerequisites
 
-*   Clone [**cloud-custodian**](https://github.com/cloud-custodian/cloud-custodian.git) and switch to a **develop** branch.
-*   **Install Custodian using make** (if it hasn't been done yet) - **[here is how](https://github.com/epam/ecc-aws-rulepack/wiki/How-to-use-AWS#Install-Cloud-Custodian),** and **activate a virtual environment** `source .venv/bin/activate`.
+*   Clone [**cloud-custodian**](https://github.com/cloud-custodian/cloud-custodian.git).
+*   **Install Custodian using make** (if it hasn't been done yet) - **[here is how](https://github.com/epam/ecc-aws-rulepack/wiki/How-to-use-AWS#install-cloud-custodian),** and **activate a virtual environment** `source .venv/bin/activate`.
 *   Move **_[ecc-aws-rulepack/.github/workflows/scripts/policy_as_test.py](https://github.com/epam/ecc-aws-rulepack/blob/main/.github/workflows/scripts/policy_as_test.py)_** and **_[ecc-aws-rulepack/.github/workflows/scripts/green_policy_test.py](https://github.com/epam/ecc-aws-rulepack/blob/main/.github/workflows/scripts/green_policy_test.py)_** to **_cloud-custodian_** folder. Move **_[ecc-aws-rulepack/.github/workflows/scripts/gcp_common.py](https://github.com/epam/ecc-aws-rulepack/blob/main/.github/workflows/scripts/gcp_common.py)_** to **_cloud-custodian/tools/c7n_gcp/tests/_** folder.
 *   Create **_policy_test.py_** inside _**cloud-custodian/.\***_
 

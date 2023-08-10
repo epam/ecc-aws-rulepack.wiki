@@ -2,9 +2,9 @@
 ---
 
 ## Table of Contents
-1. [Git branching strategy](#Git-branching-strategy)  
-2. [Git workflow for rules creation](#Git-workflow-for-rules-creation) 
-3. [Repository layout for static rules](#Repository-layout-for-static-rules)  
+1. [Git branching strategy](#git-branching-strategy)  
+2. [Git workflow for rules creation](#git-workflow-for-rules-creation) 
+3. [Repository layout for static rules](#repository-layout-for-static-rules)  
 
 ---
 
@@ -103,7 +103,6 @@ When you have a (Issue) ticket assigned for you to create a new rule, you should
     
     
     Commits with messages, that have no type, will be added to the group Other Changes.
-    To exclude a commit from the changelog file use type [skip].
     
     
     > :information_source: **Note**: 

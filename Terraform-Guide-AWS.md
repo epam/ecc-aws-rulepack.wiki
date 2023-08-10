@@ -4,22 +4,22 @@ Terraform is an IaC tool used to create and change your virtual infrastructure. 
 ---
 
 ## Table of Contents
-1. [Pre-requisites](#Pre-requisites)  
-    1.1. [Create folders](#Create-folders)  
-    1.2 [Green/Red folder structure](#Green/Red-folder-structure)  
-2. [Rules for Terraform code creation](#Rules-for-Terraform-code-creation)  
-  2.1. [Split terraform resources by service into separate files](#Split-terraform-resources-by-service-into-separate-files)  
-  2.2. [Content of "provider.tf" file](#Content-of-"provider.tf"-file)  
-  2.3. [Content of "variables.tf" file](#Content-of-"variables.tf"-file)  
-  2.4. [Content of "terraform.tfvars" file](#Content-of-"terraform.tfvars"-file)  
-  2.5. [A "resource" block name](#A-"resource"-block-name)  
-  2.6. [Value of the argument "Name"](#Value-of-the-argument-"Name")  
-  2.7. [Tags](#Tags)  
-  2.8. [Instances AMI](#Instances-AMI)  
-  2.9. [Random password generation](#Random-password-generation)  
-3. [Terraform language style conventions](#Terraform-language-style-conventions)  
-4. [AWS provider versioning](#AWS-provider-versioning)  
-5. [Terraform basic tutorials](#Terraform-basic-tutorials)
+1. [Pre-requisites](#pre-requisites)  
+    1.1. [Create folders](#create-folders)  
+    1.2 [Green/Red folder structure](#green/red-folder-structure)  
+2. [Rules for Terraform code creation](#rules-for-terraform-code-creation)  
+  2.1. [Split terraform resources by service into separate files](#split-terraform-resources-by-service-into-separate-files)  
+  2.2. [Content of "provider.tf" file](#content-of-"provider.tf"-file)  
+  2.3. [Content of "variables.tf" file](#content-of-"variables.tf"-file)  
+  2.4. [Content of "terraform.tfvars" file](#content-of-"terraform.tfvars"-file)  
+  2.5. [A "resource" block name](#a-"resource"-block-name)  
+  2.6. [Value of the argument "Name"](#value-of-the-argument-"name")  
+  2.7. [Tags](#tags)  
+  2.8. [Instances AMI](#instances-ami)  
+  2.9. [Random password generation](#random-password-generation)  
+3. [Terraform language style conventions](#terraform-language-style-conventions)  
+4. [AWS provider versioning](#aws-provider-versioning)  
+5. [Terraform basic tutorials](#terraform-basic-tutorials)
 
 ---
 
@@ -72,7 +72,7 @@ For example, it will be easier for understanding to have separate files contain
 
 ### Content of "provider.tf" file
 
-(More information about provider versioning in [AWS provider versioning](#AWS-provider-versioning))
+(More information about provider versioning in [AWS provider versioning](#aws-provider-versioning))
 
 ```terraform
 terraform {

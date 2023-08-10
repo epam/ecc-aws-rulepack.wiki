@@ -23,9 +23,8 @@ Custodian policies are expressed in YAML and include:  
 
 *   The type of resource to run the policy against
 *   Filters to narrow down the set of resources
-*   Actions to take on the defined set of resources
 
-Custodian describes the infrastructure in a specified account. Having done this, it applies the selected rules against the infrastructure and provides information on the resources that brake the defined rules. The result is available as a JSON file. Besides, the data are added to the Vulnerabilities report. 
+Custodian describes the infrastructure in a specified account. Having done this, it applies the selected rules against the infrastructure and provides information on the resources that brake the defined rules. The result is available as a JSON file. 
 
 You can find information about the workflow [here](https://github.com/epam/ecc-aws-rulepack/wiki/How-to-use-AWS).
 

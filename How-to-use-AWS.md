@@ -4,16 +4,16 @@ This page describes how to install and use **Cloud Custodian** for **AWS**.  
 ---
 
 ## Table of Contents
-1. [Pre-requisites](#Pre-requisites)  
-    1.1. [Install Python 3](#Install-Python-3)  
-    1.2. [Create an AWS account and generate an access key ](#Create-an-AWS-account-and-generate-an-access-key)  
-    1.3. [Install ASW CLI ](#Install-ASW-CLI)  
-2. [Install Cloud Custodian](#Install-Cloud-Custodian)  
-3. [Scan a project](#Scan-a-project)  
-  3.1. [Explore Cloud Custodian](#Explore-Cloud-Custodian)  
-  3.2. [Run a policy](#Run-a-policy)  
-  3.3. [Cross-region policies](#Cross-region-policies)  
-4. [Useful links](#Useful-links)
+1. [Pre-requisites](#pre-requisites)  
+    1.1. [Install Python 3](#install-python-3)  
+    1.2. [Create an AWS account and generate an access key ](#create-an-aws-account-and-generate-an-access-key)  
+    1.3. [Install AWS CLI ](#install-aws-cli)  
+2. [Install Cloud Custodian](#install-cloud-custodian)  
+3. [Scan a project](#scan-a-project)  
+  3.1. [Explore Cloud Custodian](#explore-cloud-custodian)  
+  3.2. [Run a policy](#run-a-policy)  
+  3.3. [Cross-region policies](#cross-region-policies)  
+4. [Useful links](#useful-links)
 
 ---
 
@@ -58,7 +58,7 @@ Prior to installing Cloud Custodian, you need to perform the following steps: 
 | 2\. Generate an access key | [https://docs.aws.amazon.com/powershell/latest/userguide/pstools-appendix-sign-up.html](https://docs.aws.amazon.com/powershell/latest/userguide/pstools-appendix-sign-up.html) |
 
 
-### Install ASW CLI 
+### Install AWS CLI 
 
 To authenticate to Cloud Custodian, you need to install **AWS CLI** first. 
 
@@ -213,6 +213,7 @@ Some AWS resources are cross-regional (global) and policies with these resources
 
 **Check the resources below to find more information about Cloud Custodian, AWS, and the rules:**
 
-*   Official Cloud Custodian documentation: https://cloudcustodian.io/  
-*   You can use the git repository for Cloud Custodian installation: https://github.com/cloud-custodian/cloud-custodian.git  
-*   Policies for analyzing AWS using Custodian: https://github.com/epam/ecc-aws-rulepack
+*   Official Cloud Custodian documentation: https://cloudcustodian.io/; 
+*   You can use the git repository for Cloud Custodian installation: https://github.com/cloud-custodian/cloud-custodian.git; 
+*   Policies for analyzing AWS using Custodian: https://github.com/epam/ecc-aws-rulepack; 
+*   What is Cloud Custodian?: https://www.youtube.com/watch?v=bGtQiGQOkHs.
