@@ -9,6 +9,10 @@ The Index (comment) structure follows a pattern that represents different metada
 5. Customization: Indicates whether the rule have 'customization' (1) or not (0). (1 digit)
 6. Multiregional: Indicates whether the rule is multiregional (1) or not (0). (1 digit)
 
+Example of how to use tables and indexes to define metadata attributes:
+
+
+
 ## Attribute Mappings
 
 Here are the attribute mappings used to construct the Index (comment):
