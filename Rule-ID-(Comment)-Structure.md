@@ -130,7 +130,7 @@ Source | Index
 -- | --
 Azure Security Benchmark (V3) | 00
 CIS Amazon Web Services Foundations Benchmark v1.2.0 | 01
-CIS Amazon Web Services Foundations Benchmark v1.5.0 | 02
+CIS Amazon Web Services Foundations Benchmark v1.4.0 | 02
 CIS Amazon Web Services Foundations Benchmark v1.5.0 | 03
 CIS AWS Compute Services Benchmark v1.0.0 | 04
 CIS AWS EKS Benchmark 1.1.0 | 05
