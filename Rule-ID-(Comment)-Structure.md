@@ -1,24 +1,24 @@
-# Rule ID (Comment) Structure
+# Rule Index (Comment) Structure
 
-The ID (comment) structure follows a pattern that represents different metadata attributes of a rule. Each 2-digit sequence in the ID corresponds to a specific attribute value. The structure is as follows:
+The Index (comment) structure follows a pattern that represents different metadata attributes of a rule. The Index contains 10 digits and have following structure:
 
-- Cloud: Represents the cloud provider where the rule is applicable.
-- Category: Represents the category of the rule, indicating its purpose or focus.
-- Service Section: Represents the section of the cloud service to which the rule pertains.
-- Source: Represents the source of the rule (e.g., benchmark).
-- Customization: Indicates whether the rule have 'customization' (1) or not (0).
-- Multiregional: Indicates whether the rule is multiregional (1) or not (0).
+1. Cloud: Represents the cloud provider where the rule is applicable. (2 digits)
+2. Category: Represents the category of the rule, indicating its purpose or focus. (2 digits)
+3. Service Section: Represents the section of the cloud service to which the rule pertains. (2 digits)
+4. Source: Represents the source of the rule (e.g., benchmark). (2 digits)
+5. Customization: Indicates whether the rule have 'customization' (1) or not (0). (1 digit)
+6. Multiregional: Indicates whether the rule is multiregional (1) or not (0). (1 digit)
 
 ## Attribute Mappings
 
-Here are the attribute mappings used to construct the ID (comment):
+Here are the attribute mappings used to construct the Index (comment):
 
 ### Cloud Mapping
 <html>
 <body>
 <!--StartFragment-->
 
-Cloud | ID
+Cloud | Index
 -- | --
 AWS | 00
 GCP | 01
@@ -34,7 +34,7 @@ AZURE | 02
 <body>
 <!--StartFragment-->
 
-Category | ID
+Category | Index
 -- | --
 FinOps | 00
 Lifecycle management | 01
@@ -95,7 +95,7 @@ High availability | 50
 <body>
 <!--StartFragment-->
 
-Service Section | ID
+Service Section | Index
 -- | --
 Identity and Access Management | 00
 Logging and Monitoring | 01
@@ -126,7 +126,7 @@ Microsoft Defender for Cloud | 18
 <body>
 <!--StartFragment-->
 
-Source | ID
+Source | Index
 -- | --
 Azure Security Benchmark (V3) | 00
 CIS Amazon Web Services Foundations Benchmark v1.2.0 | 01
@@ -157,13 +157,13 @@ PCI DSS | 22
 </html>
 
 ### Customization Mapping
-| Customization | ID |
+| Customization | Index |
 |---------------|----|
 | Present       | 1  |
 | Absent        | 0  |
 
 ### Multiregional Mapping
-| Multiregional | ID |
+| Multiregional | Index |
 |---------------|----|
 | Present       | 1  |
 | Absent        | 0  |
