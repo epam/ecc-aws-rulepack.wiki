@@ -11,7 +11,7 @@ The Index (comment) structure follows a pattern that represents different metada
 
 Example of how to use tables and indexes to define metadata attributes:
 
-
+![image](images/indexDark.png)
 
 ## Attribute Mappings
 
