@@ -10,9 +10,9 @@
   2.4. [Source Mapping](#source-mapping)
   2.5. [Customization Mapping](#customization-mapping)
   2.6. [Multiregional Mapping](multiregional-mapping)
-2. [Create static rule](#create-static-rule)  
-  2.1. [Reverse rules](#reverse-rules)  
-  2.2. [Reverse rules](#reverse-rules)  
+2. [Attribute Mappings](#attribute-mappings)  
+  2.1. [Cloud Mapping](#cloud-mapping)  
+  2.2. [Category Mapping](#category-mapping)  
 ---
 
 ## Structure of the Index
