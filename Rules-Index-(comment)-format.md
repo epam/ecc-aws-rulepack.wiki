@@ -12,6 +12,7 @@
   2.6. [Multiregional Mapping](multiregional-mapping)
 2. [Create static rule](#create-static-rule)  
   2.1. [Reverse rules](#reverse-rules)  
+  2.2. [Reverse rules](#reverse-rules)  
 ---
 
 ## Structure of the Index
