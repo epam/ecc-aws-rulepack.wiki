@@ -1,4 +1,14 @@
-# Rule Index (Comment) Structure
+# Rules Index (comment) format
+
+---
+## Table of Contents
+1. Attribute Mappings](#attribute-mappings)  
+2. [Create static rule](#create-static-rule)  
+  2.1. [Reverse rules](#reverse-rules)  
+3. [Write Python test](#write-python-test)  
+4. [Create a file with minimal permissions](#create-a-file-with-minimal-permissions)  
+---
+
 
 The Index (comment) structure follows a pattern that represents different metadata attributes of a rule. The Index contains 10 digits and have following structure:
 
@@ -27,6 +37,7 @@ Cloud | Index
 AWS | 00
 GCP | 01
 AZURE | 02
+Kubernetes | 03
 
 <!--EndFragment-->
 </body>
