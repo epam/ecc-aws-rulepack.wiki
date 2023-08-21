@@ -50,8 +50,10 @@ Kubernetes | 03
 </body>
 </html>
 
-
 ### Category Mapping
+<details>
+<summary>Category mapping</summary>
+
 <html>
 <body>
 <!--StartFragment-->
@@ -112,6 +114,8 @@ High availability | 50
 </body>
 </html>
 
+</details>
+
 ### Service Section Mapping
 <html>
 <body>
@@ -144,6 +148,10 @@ Microsoft Defender for Cloud | 18
 </html>
 
 ### Source Mapping
+
+<details>
+<summary>Source Mapping</summary>
+
 <html>
 <body>
 <!--StartFragment-->
@@ -177,6 +185,8 @@ PCI DSS | 22
 <!--EndFragment-->
 </body>
 </html>
+</details>
+
 
 ### Customization Mapping
 | Customization | Index |
