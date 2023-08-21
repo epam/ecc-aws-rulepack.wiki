@@ -16,9 +16,9 @@
 
 The Index (comment) structure follows a pattern that represents different metadata attributes of a rule. The Index contains 10 digits and have following structure:
 
-1. Cloud: Represents the cloud provider where the rule is applicable. (2 digits)
+1. Cloud: Represents the cloud/technology provider where the rule is applicable. (2 digits)
 2. Category: Represents the category of the rule, indicating its purpose or focus. (2 digits)
-3. Service Section: Represents the section of the cloud service to which the rule pertains. (2 digits)
+3. Service Section: Represents the section of the cloud service to which the rule applies. (2 digits)
 4. Source: Represents the source of the rule (e.g., benchmark). (2 digits)
 5. Customization: Indicates whether the rule have 'customization' (1) or not (0). (1 digit)
 6. Multiregional: Indicates whether the rule is multiregional (1) or not (0). (1 digit)
