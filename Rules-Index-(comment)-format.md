@@ -2,7 +2,7 @@
 
 ---
 ## Table of Contents
-1. Attribute Mappings](#attribute-mappings)  
+1. [Attribute Mappings](#attribute-mappings)  
 2. [Create static rule](#create-static-rule)  
   2.1. [Reverse rules](#reverse-rules)  
 3. [Write Python test](#write-python-test)  
