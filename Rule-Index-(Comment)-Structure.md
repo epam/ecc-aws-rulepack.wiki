@@ -82,6 +82,8 @@ Inventory | 18
 Logging | 19
 Resource configuration | 20
 Vulnerability, patch, and version management | 21
+Secure access management | 22
+Secure configuration | 23
 Secure network configuration | 24
 Data protection | 25
 API protection | 26
