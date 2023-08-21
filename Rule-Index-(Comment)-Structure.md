@@ -1,5 +1,4 @@
-# Rules Index (comment) format
-
+# Rule Index (Comment) Structure
 ---
 ## Table of Contents
 1. [Structure of the Index](#structure-of-the-index)
