@@ -2,13 +2,14 @@
 
 ---
 ## Table of Contents
-1. [Attribute Mappings](#attribute-mappings)  
-2. [Create static rule](#create-static-rule)  
-  2.1. [Reverse rules](#reverse-rules)  
-3. [Write Python test](#write-python-test)  
-4. [Create a file with minimal permissions](#create-a-file-with-minimal-permissions)  
+1. [Structure of the Index](#structure-of-the-index)
+2. [Attribute Mappings](#attribute-mappings)
+   2.1. [Cloud Mapping](#cloud-mapping)
+   2.2. [Category Mapping]
+   2.3. [Service Section Mapping]
 ---
 
+## Structure of the Index
 
 The Index (comment) structure follows a pattern that represents different metadata attributes of a rule. The Index contains 10 digits and have following structure:
 
