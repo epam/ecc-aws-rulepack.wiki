@@ -117,6 +117,10 @@ High availability | 50
 </details>
 
 ### Service Section Mapping
+<details>
+<summary>Service Section Mapping</summary>
+
+
 <html>
 <body>
 <!--StartFragment-->
@@ -146,6 +150,10 @@ Microsoft Defender for Cloud | 18
 <!--EndFragment-->
 </body>
 </html>
+
+</details>
+
+
 
 ### Source Mapping
 
