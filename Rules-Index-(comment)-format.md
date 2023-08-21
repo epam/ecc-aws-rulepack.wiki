@@ -3,16 +3,13 @@
 ---
 ## Table of Contents
 1. [Structure of the Index](#structure-of-the-index)
-2. [Attribute Mappings](#attribute-mappings)
-  2.1. [Cloud Mapping](#cloud-mapping)
-  2.2. [Category Mapping](#category-mapping)
-  2.3. [Service Section Mapping](#service-section-mapping)
-  2.4. [Source Mapping](#source-mapping)
-  2.5. [Customization Mapping](#customization-mapping)
-  2.6. [Multiregional Mapping](multiregional-mapping)
 2. [Attribute Mappings](#attribute-mappings)  
   2.1. [Cloud Mapping](#cloud-mapping)  
   2.2. [Category Mapping](#category-mapping)  
+  2.3. [Service Section Mapping](#service-section-mapping)  
+  2.4. [Source Mapping](#source-mapping)  
+  2.5. [Customization Mapping](#customization-mapping)  
+  2.6. [Multiregional Mapping](#multiregional-mapping)  
 ---
 
 ## Structure of the Index
