@@ -43,7 +43,7 @@ Here are the attribute mappings used to construct the Index (comment):
 
 Cloud | Index
 -- | --
-Absent | 00
+None | 00
 AWS | 01
 AZURE | 02
 GCP | 03
@@ -59,7 +59,7 @@ GCP | 03
 
 Platform | Index
 -- | --
-Absent | 00
+None | 00
 Kubernetes | 01
 OpenShift | 02
 Kubernetes and OpenShift | 03
