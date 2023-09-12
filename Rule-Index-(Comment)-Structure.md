@@ -107,10 +107,10 @@ Data protection | 25
 API protection | 26
 Protective services | 27
 Secure development | 28
-Key management | 29
+Key, Secrets, and Certificate management | 29
 Network security | 30
 Resilience | 31
-Application monitoring | 32
+Monitoring | 32
 Access control | 33
 Passwordless authentication | 34
 Root user access restrictions | 35
