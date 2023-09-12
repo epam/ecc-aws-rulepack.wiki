@@ -26,7 +26,7 @@ The Index (comment) structure follows a pattern that represents different metada
 
 Example of Index name structure:
 
-<img src="images/index01.jpg">
+<img src="images/index01.jpg" width=30% height=30%>
 
 Example of how to use tables and indexes to define metadata attributes:
 
