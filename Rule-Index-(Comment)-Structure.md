@@ -30,7 +30,7 @@ Example of Index name structure:
 
 Example of how to use tables and indexes to define metadata attributes:
 
-<img src="images/index02.jpg" width=75% height=75%>
+<img src="images/index02.jpg" width=40% height=40%>
 
 ## Attribute Mappings
 
