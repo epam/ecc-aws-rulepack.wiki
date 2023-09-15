@@ -87,7 +87,7 @@ When you have a (Issue) ticket assigned for you to create a new rule, you should
     | Type | Group name | Comment example | Description |
     | --- | --- | --- | --- |
     | new | New Policies | added policy ecc-aws-010-policy_name | for new policies with terraform files and tests |
-    |upd |Updates|updated policies 017, 124 <br> updated a number of policies (see the list in the commit message) | upd due to new policy vision (for example, expanding rule filter conditions) |
+    |upd |Updates|updated policies 017, 124 <br> updated a number of policies (see the list in the commit message) | upd due to new policy version (for example, expanding rule filter conditions) |
     | p-fix | Policy Fixes | fixed policies 043, 342 <br>fixed a number of policies (see the list in the commit message) |fix of the incorrect implementation|
     |tf-fix|Terraform Fixes|fixed terraform for policies 043, 342 <br> fixed a number of terraform files for policies (see the list in the commit message)||
     |t-fix|Test Fixes|fixed tests for policies 043, 342 <br>fixed a number of tests for policies (see the list in the commit message)||
