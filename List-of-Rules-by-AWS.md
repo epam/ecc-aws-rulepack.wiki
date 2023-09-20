@@ -472,4 +472,8 @@ Up to date on 24-Aug-2023
 |ecc-aws-544-cloudtrail_delivery_failing                                                |CloudTrail logs delivery failing                                                                                          |
 |ecc-aws-545-step_function_state_machine_logging_enabled                                |AWS Step Function State Machine logging is disabled                                                                       |
 |ecc-aws-546-kinesis_streams_retention_period_set_correctly                             |Kinesis Stream retention period is not set correctly                                                                      |
+|ecc-aws-547-rds_instance_generation                                                    |RDS instance is not using last generation classes |
 |ecc-aws-548-ebs_volumes_are_of_type_gp3_instead_of_gp2                                 |EBS volumes are type of gp2 instead of gp3                                                                                |
+|ecc-aws-552-dynamodb_tables_unused                                                     |Unused Amazon DynamoDB tables |
+|ecc-aws-553-unused_clb                                                                 |Classic Load Balancers without attached instances |
+|ecc-aws-560-unused_sns_topic                                                           |Amazon SNS topics unused |
