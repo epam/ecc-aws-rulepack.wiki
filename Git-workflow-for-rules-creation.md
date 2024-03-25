@@ -78,7 +78,7 @@ When you have a (Issue) ticket assigned for you to create a new rule, you should
     For example, new: added policy ecc-aws-010-policy_name
     ```bash
     git add .
-    git commit -m "new: added policy ecc-aws-010-policy_name"
+    git commit -m "new: add policy ecc-aws-010-policy_name"
     git push -u origin feature/ecc-aws-010-policy_name
     ```
     
@@ -86,19 +86,19 @@ When you have a (Issue) ticket assigned for you to create a new rule, you should
     
     | Type | Group name | Comment example | Description |
     | --- | --- | --- | --- |
-    | new | New Policies | added policy ecc-aws-010-policy_name | for new policies with terraform files and tests |
-    |upd |Updates|updated policies 017, 124 <br> updated a number of policies (see the list in the commit message) | upd due to new policy version (for example, expanding rule filter conditions) |
-    | p-fix | Policy Fixes | fixed policies 043, 342 <br>fixed a number of policies (see the list in the commit message) |fix of the incorrect implementation|
-    |tf-fix|Terraform Fixes|fixed terraform for policies 043, 342 <br> fixed a number of terraform files for policies (see the list in the commit message)||
-    |t-fix|Test Fixes|fixed tests for policies 043, 342 <br>fixed a number of tests for policies (see the list in the commit message)||
-    |del|Deletions|deleted policies 012, 129 <br>deleted terraform for policy 235 <br>deleted tests for policy 012||
-    |doc|Documentation Changes|added "How to use" info updated "Smth" info||
+    | new | New Policies | add policy ecc-aws-010-policy_name | for new policies with terraform files and tests |
+    |upd |Updates|update policies 017, 124 <br> update a number of policies (see the list in the commit message) | upd due to new policy version (for example, expanding rule filter conditions) |
+    | p-fix | Policy Fixes | fix policies 043, 342 <br>fix a number of policies (see the list in the commit message) |fix of the incorrect implementation|
+    |tf-fix|Terraform Fixes|fix terraform for policies 043, 342 <br> fix a number of terraform files for policies (see the list in the commit message)||
+    |t-fix|Test Fixes|fix tests for policies 043, 342 <br>fix a number of tests for policies (see the list in the commit message)||
+    |del|Deletions|delete policies 012, 129 <br>delete terraform for policy 235 <br>delete tests for policy 012||
+    |doc|Documentation Changes|add "How to use" info <br>update "Smth" info||
     
     *commit with type [new] must include only one policy
     
     *if it's more than 20 updates/fixes in one commit, use the commit message with '(see the list in the commit message)' and then write policy numbers after the blank row:
     
-    > upd: updated a number of policies (see the list in the commit message)  
+    > upd: update a number of policies (see the list in the commit message)  
     > 012, 623, 124, 227...
     
     
