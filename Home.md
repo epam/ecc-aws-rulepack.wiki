@@ -5,7 +5,7 @@ This page contains an overview of the Product and its major features and describ
 
 ## About Product
 
-### Rulesets for [AWS](https://github.com/epam/ecc-aws-rulepack), [Azure](https://github.com/epam/ecc-azure-rulepack), [GCP](https://github.com/epam/ecc-gcp-rulepack)
+### Rulesets for [AWS](https://github.com/epam/ecc-aws-rulepack), [Azure](https://github.com/epam/ecc-azure-rulepack), [GCP](https://github.com/epam/ecc-gcp-rulepack), [Kubernetes](https://github.com/epam/ecc-kubernetes-rulepack), [OpenStack](https://github.com/epam/ecc-openstack-rulepack)
 
 Rules for different Cloud providers differ in content. However, they are alike. This is necessary because services with instances in AWS, Google, and Azure are called and accessed differently. 
 
